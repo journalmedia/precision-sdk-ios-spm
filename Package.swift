@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PrecisionSDK",
-            url: "https://precision-cdn.s3.eu-west-1.amazonaws.com/mobile-sdks/ios/binaries/precision-sdk-ios/0.9.3/PrecisionSDK.xcframework.zip",
-            checksum: "128d5ba19c83a72b88ea28787f329945d3963894b222ba2fc9e7ce0a254df38b"
+            url: "https://precision-cdn.s3.eu-west-1.amazonaws.com/mobile-sdks/ios/binaries/precision-sdk-ios/0.9.4/PrecisionSDK.xcframework.zip",
+            checksum: "aac6f9dce88e8bd7cb90398ad37cf8fbb7d0292923b533c6715919e56c656670"
         )
     ]
 )
