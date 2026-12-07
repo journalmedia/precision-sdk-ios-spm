@@ -13,7 +13,7 @@ Binary Swift Package distribution for `PrecisionSDK`.
 dependencies: [
     .package(
         url: "https://github.com/journalmedia/precision-sdk-ios-spm.git",
-        from: "0.9.5"
+        from: "1.0.0"
     )
 ]
 ```
